@@ -1,0 +1,425 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  color: #0f172a;
+  background-color: #f3f4f6;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  background: #f3f4f6;
+  min-height: 100vh;
+}
+
+.topbar {
+  background: #111827;
+  color: #ffffff;
+  padding: 18px 32px 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.topbar h1 {
+  margin: 6px 0;
+  font-size: 24px;
+  letter-spacing: -0.4px;
+}
+
+.topbar .subtitle {
+  margin: 0;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 1.4px;
+  color: #6b7280;
+}
+
+.layout-grid {
+  display: grid;
+  grid-template-columns: 30% 35% 35%;
+  gap: 20px;
+  padding: 22px 32px 32px;
+  align-items: start;
+}
+
+.panel {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  padding: 16px 18px 20px;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.panel-title {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 8px;
+  letter-spacing: 0.2px;
+}
+
+.claims-list h3,
+.claim-overview h3,
+.claim-overview h4,
+.agent-card h4 {
+  margin: 4px 0;
+}
+
+.claims-list__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.claims-list__header h3 {
+  margin: 2px 0;
+}
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  margin: 12px 0;
+  color: #6b7280;
+}
+
+.toggle span {
+  cursor: pointer;
+}
+
+.toggle .active {
+  color: #111827;
+  font-weight: 600;
+}
+
+.toggle .divider {
+  color: #d1d5db;
+  cursor: default;
+}
+
+.table-wrapper {
+  overflow: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+  background: #f9fafb;
+  font-weight: 600;
+  color: #4b5563;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+tbody tr {
+  cursor: pointer;
+  transition: background 120ms ease, box-shadow 120ms ease;
+}
+
+tbody tr:hover {
+  background: #f3f4f6;
+}
+
+tbody tr.selected {
+  background: #e0f2fe;
+  box-shadow: inset 3px 0 0 #2563eb;
+}
+
+.empty-row {
+  text-align: center;
+  color: #9ca3af;
+}
+
+.claim-overview .section {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.grid.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.label {
+  margin: 0 0 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #6b7280;
+}
+
+.value {
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+
+.incident,
+.fnol {
+  margin-top: 8px;
+}
+
+.doc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.doc-item {
+  border: 1px dashed #e5e7eb;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.claims-list button,
+.claim-overview button,
+.agent-card button {
+  align-self: flex-start;
+}
+
+button {
+  border-radius: 10px;
+  border: none;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button.primary {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.2);
+}
+
+button.primary:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+button.secondary {
+  background: #f3f4f6;
+  color: #111827;
+  border: 1px solid #e5e7eb;
+}
+
+button.secondary:hover {
+  background: #e5e7eb;
+}
+
+button.ghost {
+  background: transparent;
+  border: 1px dashed #cbd5e1;
+  color: #111827;
+}
+
+button.ghost:hover {
+  background: #f3f4f6;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: none;
+}
+
+.pill.green {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.pill.amber {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.pill.red {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.pill.neutral {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.pill.success {
+  background: #e0f2fe;
+  color: #0ea5e9;
+}
+
+.pill.warning {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.pill.status-complete,
+.pill.status-received {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.pill.status-partial {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.pill.status-pending {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.pill.status-issue,
+.pill.status-expired {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.pill.status-in-progress {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.agent-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.agent-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 14px;
+  background: linear-gradient(135deg, #ffffff, #fbfbff);
+}
+
+.agent-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.checklist {
+  display: grid;
+  gap: 8px;
+  margin: 8px 0 10px;
+}
+
+.checklist__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.checklist input {
+  accent-color: #2563eb;
+}
+
+.list {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.list__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.list__row.total {
+  font-weight: 700;
+}
+
+.callout {
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 10px 12px;
+  color: #111827;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.notes {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  color: #4b5563;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+
+.micro {
+  margin: 2px 0 0;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.empty-state {
+  display: grid;
+  place-items: center;
+  min-height: 200px;
+  color: #9ca3af;
+  text-align: center;
+  border: 1px dashed #e5e7eb;
+  border-radius: 12px;
+}
+
+@media (max-width: 1200px) {
+  .layout-grid {
+    grid-template-columns: 1fr;
+  }
+}
