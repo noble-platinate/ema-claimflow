@@ -143,8 +143,8 @@ function App() {
     <div className="app-shell">
       <header className="topbar">
         <div>
-          <div className="eyebrow">Ema ClaimFlow</div>
-          <h1>Ema ClaimFlow – Minor OD STP Orchestrator</h1>
+          <div className="eyebrow">ClaimFlow</div>
+          <h1>ClaimFlow – Minor OD STP Orchestrator</h1>
           <p className="subtitle">
             Agentic STP for Minor Own-Damage claims (&lt; ₹20k) with human oversight.
           </p>
